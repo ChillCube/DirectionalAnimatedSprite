@@ -1,6 +1,6 @@
 # DirectionalAnimatedSprite
 
-A sprite that can be set to "look" into different directions
+ into different directions
 
 ## Installation
 
